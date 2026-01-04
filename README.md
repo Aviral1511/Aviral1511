@@ -9,7 +9,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=Full+Stack+Developer;GenAI+Developer;Backend+Performance+Optimizer;Open+Source+Contributor;Lifelong+Learner&center=true&width=550&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com?lines=Problem+Solving;Full+Stack+Developer;GenAI+Developer;Backend+Performance+Optimizer;Open+Source+Contributor;Lifelong+Learner&center=true&width=550&height=45">
 </p>
 
 <p align="center">
