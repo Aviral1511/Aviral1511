@@ -9,7 +9,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=Full+Stack+Developer;GenAI+Engineer;Backend+Performance+Optimizer;Open+Source+Contributor;Lifelong+Learner&center=true&width=550&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com?lines=Full+Stack+Developer;GenAI+Developer;Backend+Performance+Optimizer;Open+Source+Contributor;Lifelong+Learner&center=true&width=550&height=45">
 </p>
 
 <p align="center">
@@ -32,29 +32,32 @@
 
 ### 💻 Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,js,html,css" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,js,html,css,redux,bootstrap" />
 </p>
 
 ### ⚙️ Backend
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,mysql" />
 </p>
 
-### 🤖 AI / ML
-<p>
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
+### 📚 Core Computer Science Subjects
+<p align="center">
+  <img src="https://img.shields.io/badge/OOPs-4B8BBE?style=for-the-badge&logo=java&logoColor=white" /> &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Computer%20Networks-0A66C2?style=for-the-badge&logo=cisco&logoColor=white" /> &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/DBMS-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /> &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Operating%20Systems-000000?style=for-the-badge&logo=linux&logoColor=white" /> &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Software%20Engineering-6A5ACD?style=for-the-badge&logo=git&logoColor=white" /> &nbsp;&nbsp;
 </p>
+
 
 - Gemini API
 - RAG (Retrieval Augmented Generation)
-- CNNs & Hybrid Deep Learning Models
-- Attention Mechanisms, Contrastive Learning
 
 ---
 
 ### ☁️ Tools & Platforms
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,render,linux,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,linux,vscode,postman" />
 </p>
 
 ---
@@ -121,10 +124,25 @@
 
 ## 🧑‍💻 Coding Profiles
 
-- 💡 **LeetCode:** https://leetcode.com/_Aviral_ 
-- 🧠 **Codeforces:** https://codeforces.com/profile/_Aviral_
-- 🧮 **CodeChef:** https://www.codechef.com/users/tech_tiger_15 
-- 📘 **GeeksforGeeks:** https://www.geeksforgeeks.org/profile/avirallevsc9
+
+<p align="center">
+  <a href="https://leetcode.com/_Aviral_" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=orange" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://codeforces.com/profile/__Aviral__" target="_blank">
+    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.codechef.com/users/tech_tiger_15" target="_blank">
+    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.geeksforgeeks.org/profile/avirallevsc9" target="_blank">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-0F9D58?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
+  </a>
+</p>
+ <p align="center"> 💡 <b>LeetCode</b> &nbsp; | &nbsp; 🧠 <b>Codeforces</b> &nbsp; | &nbsp; 🧮 <b>CodeChef</b> &nbsp; | &nbsp; 📘 <b>GeeksforGeeks</b> </p>
 
 ---
 
@@ -133,32 +151,20 @@
 📌 **Download Resume:**  
 👉 https://drive.google.com/file/d/1Tr177fUI055d3JbIYPBnHymDl2bFsiGe/view?usp=sharing
 
-*(Keep it public or restricted to "Anyone with link")*
-
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aviral1511&show_icons=true&theme=tokyonight" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aviral1511&layout=compact&theme=tokyonight" height="180"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aviral1511&theme=tokyonight" />
-</p>
-
----
 
 ## 🌍 Connect With Me
 
 <p>
-  <a href="https://www.linkedin.com/in/your-link">
-    <img src="https://www.linkedin.com/in/aviral-tiwari-78620524b/" />
+  <a href="https://skillicons.dev/icons?i=linkedin">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="aviral.legend520@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" />
   </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/Aviral1511">
     <img src="https://skillicons.dev/icons?i=github" />
   </a>
