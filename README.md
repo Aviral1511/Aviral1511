@@ -102,16 +102,6 @@
 
 ---
 
-### 💼 **TalentQuest — Job Marketplace**
-**Tech:** React.js, Node.js, MongoDB, Redux Toolkit  
-
-✔ Job posting & applications  
-✔ Recruiter dashboards  
-✔ Secure authentication  
-✔ Optimized state management
-
----
-
 ## 🏆 Achievements
 
 - 🥇 **LeetCode Knight**
@@ -149,7 +139,7 @@
 ## 📄 Resume
 
 📌 **Download Resume:**  
-👉 https://drive.google.com/file/d/1Tr177fUI055d3JbIYPBnHymDl2bFsiGe/view?usp=sharing
+👉 https://drive.google.com/file/d/1UZ-4La0ByhFITaJyHPGsIApE0OQaxoS3/view?usp=sharing
 
 ---
 
