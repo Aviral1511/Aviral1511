@@ -37,7 +37,7 @@
 
 ### ⚙️ Backend
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,mysql" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,mysql,postgresql" />
 </p>
 
 ### 📚 Core Computer Science Subjects
