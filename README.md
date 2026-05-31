@@ -139,7 +139,7 @@
 ## 📄 Resume
 
 📌 **Download Resume:**  
-👉 https://drive.google.com/file/d/1KkAY-yGnZptaWZXEXV35PBqLRvhXNSf-/view?usp=sharing
+👉 [https://drive.google.com/file/d/1KkAY-yGnZptaWZXEXV35PBqLRvhXNSf-/view?usp=sharing](https://drive.google.com/file/d/1lu4yyP4udqX4moHM1tAf5YGblz2mQ2YH/view?usp=sharing)
 
 ---
 
